@@ -1,0 +1,28 @@
+Car index: 0
+Producer: Toyota
+Model: Camry
+Year: 2015
+Cost Price: 8000
+Potential Price: 11000
+----------------------------------------------
+Car index: 1
+Producer: Audi
+Model: A6
+Year: 2017
+Cost Price: 15000
+Potential Price: 20000
+----------------------------------------------
+Car index: 2
+Producer: Mercedes
+Model: C200
+Year: 2019
+Cost Price: 22000
+Potential Price: 30000
+----------------------------------------------
+Car index: 3
+Producer: Honda
+Model: Civic
+Year: 2016
+Cost Price: 9000
+Potential Price: 12000
+----------------------------------------------

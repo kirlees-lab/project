@@ -1,0 +1,40 @@
+Employee index: 0
+Name: Ivan
+LastName: Petrov
+Patronymic: Ivanovich
+Function: Manager
+Phone: 12345
+Email: ivan@mail.com
+----------------------------------------------
+Employee index: 1
+Name: Oleg
+LastName: Sidorov
+Patronymic: Olegovich
+Function: Seller
+Phone: 54321
+Email: oleg@mail.com
+----------------------------------------------
+Employee index: 2
+Name: Anna
+LastName: Koval
+Patronymic: Andreevna
+Function: Accountant
+Phone: 77777
+Email: anna@mail.com
+----------------------------------------------
+Employee index: 3
+Name: Dima
+LastName: Shevchenko
+Patronymic: Petrovich
+Function: Mechanic
+Phone: 88888
+Email: dima@mail.com
+----------------------------------------------
+Employee index: 4
+Name: Vika
+LastName: Bondar
+Patronymic: Sergeevna
+Function: HR
+Phone: 99999
+Email: vika@mail.com
+----------------------------------------------
